@@ -1,10 +1,10 @@
-import{SCHEMA,LABELS,effective,touched,safeHTML,mediaURL,zipStore,unzipStored,validateImport}from'./review-core.mjs?v=36';
+import{SCHEMA,LABELS,effective,touched,safeHTML,mediaURL,zipStore,unzipStored,validateImport}from'./review-core.mjs?v=37';
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const channelNames={'TG компании':'Юнитрамп · Telegram','TG Романа':'Роман Сотников · Telegram','TG Кирилла':'Кирилл Шувалов · Telegram','TG Екатерины':'Екатерина Тюкавкина · Telegram','TG Оксаны':'Оксана Журман · Telegram','VK':'ВК · посты','VK Клипы':'ВК · клипы','Instagram':'Instagram компании',YouTube:'YouTube · полный выпуск','YouTube Shorts':'YouTube Shorts','IG Reels':'Instagram · Reels'};
 const textOnly=new URL(location.href).searchParams.get('mode')==='text',mainVariant=textOnly?'text':'main';
 const tags=textOnly?['Текст','Другое']:['Текст','Фото / баннер','Видео','Другое'],labels=LABELS;
 if(textOnly){document.body.classList.add('text-only');document.querySelector('.heading h1').textContent='Проверка текстов декабря';document.querySelector('.heading p').textContent='Только тексты. Решения по баннерам хранятся отдельно.';document.querySelector('.intro h2').textContent='Сначала смысл. Потом решение.';}
-const modeLink=document.getElementById('mode-link');if(textOnly&&modeLink){modeLink.href='review.html?v=36';modeLink.textContent='Полные посты ↗';}
+const modeLink=document.getElementById('mode-link');if(textOnly&&modeLink){modeLink.href='review.html?v=37';modeLink.textContent='Полные посты ↗';}
 let db=null,storageFailed=false,pending=0,queue=Promise.resolve(),posts=[],targets=new Map(),records=new Map(),audioCache=new Map(),currentKey='',slide=0,urls=[],mediaBusy=false,recording=null,recognition=null,captureToken=0,memoryDirty=false,saveTimer,toastTimer;
 const statusOf=t=>effective(records.get(t.key),t.version);
 function toast(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,4500);}
@@ -93,7 +93,7 @@ function renderCurrent(){
  const variants=visibleTargets(p);$('variant-tabs').innerHTML=variants.length>1?variants.map(x=>'<button type="button" data-variant="'+x.variant+'" class="'+(x.key===currentKey?'active':'')+'" '+(mediaBusy?'disabled':'')+'>'+esc(x.variant==='ig'?'Instagram':'Telegram + Макс')+'</button>').join(''):'';
  const extra=[];if(p.poll)extra.push('ОПРОС\n'+p.poll.question+'\n'+p.poll.options.map((v,i)=>(i+1)+'. '+v).join('\n')+'\n'+(p.poll.multiple_answers?'Можно выбрать несколько ответов':'Один вариант ответа'));if(p.first_comment)extra.push('ПЕРВЫЙ КОММЕНТАРИЙ\n'+p.first_comment);
  $('extras').replaceChildren();for(const s of extra){const box=document.createElement('div');box.className='extras';box.textContent=s;$('extras').append(box);}
- renderMedia();renderAudios();renderTags();updateDecision();renderList();updateSteps();history.replaceState(null,'','#'+encodeURIComponent(p.id)+'/'+t.variant);if(modeLink)modeLink.href='review.html?'+(textOnly?'v=36':'mode=text&v=36')+'#'+encodeURIComponent(p.id)+'/'+(textOnly?'main':'text');
+ renderMedia();renderAudios();renderTags();updateDecision();renderList();updateSteps();history.replaceState(null,'','#'+encodeURIComponent(p.id)+'/'+t.variant);if(modeLink)modeLink.href='review.html?'+(textOnly?'v=37':'mode=text&v=37')+'#'+encodeURIComponent(p.id)+'/'+(textOnly?'main':'text');
 }
 function updateSteps(){const a=filtered(),id=targets.get(currentKey)?.post.id,i=a.findIndex(p=>p.id===id);$('position').textContent=(i<0?'—':i+1)+' / '+a.length;$('prev').disabled=mediaBusy||i<=0;$('next').disabled=mediaBusy||i<0||i>=a.length-1;}
 function go(key){
@@ -195,7 +195,7 @@ $('export').addEventListener('click',exportFeedback);$('import').addEventListene
 window.addEventListener('beforeunload',e=>{if(mediaBusy||pending||memoryDirty){e.preventDefault();e.returnValue='';}});
 async function init(){
  try{
-  const res=await fetch('./review-data.json?v=15',{cache:'no-store'});if(!res.ok)throw Error('План недоступен');const data=await res.json();if(data.month!=='2026-12'||!Array.isArray(data.posts)||data.posts.length===0||new Set(data.posts.map(p=>p.id)).size!==data.posts.length)throw Error('Некорректная версия плана');
+  const res=await fetch('./review-data.json?v=37',{cache:'no-store'});if(!res.ok)throw Error('План недоступен');const data=await res.json();if(data.month!=='2026-12'||!Array.isArray(data.posts)||data.posts.length===0||new Set(data.posts.map(p=>p.id)).size!==data.posts.length)throw Error('Некорректная версия плана');
   const live=await fetch('./dec-2026.json?reviewSource='+data.source_sha256,{cache:'no-store'});if(!live.ok)throw Error('Актуальный план недоступен');const bytes=await live.arrayBuffer();const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(b=>b.toString(16).padStart(2,'0')).join('');if(hash!==data.source_sha256)throw Error('План обновлён. Согласование новой версии ещё готовится; прежние замечания сохранены.');
   posts=data.posts;window.reviewDataVersion=data.version;
   for(const p of posts){const personal=!!p.max_text;targets.set(p.id+'::text',{key:p.id+'::text',post:p,variant:'text',version:p.review_versions.text,text:p.text,html:p.text_html||p.text,media:[],label:(channelNames[p.channel]||p.channel)+' · текст'});targets.set(p.id+'::main',{key:p.id+'::main',post:p,variant:'main',version:p.review_versions.main,text:p.text,html:p.text_html||p.text,media:p.media_items||[],label:(channelNames[p.channel]||p.channel)+(personal?' + Макс':'')});if(personal&&p.instagram_text&&p.review_versions.ig)targets.set(p.id+'::ig',{key:p.id+'::ig',post:p,variant:'ig',version:p.review_versions.ig,text:p.instagram_text,html:p.instagram_html||p.instagram_text,media:p.instagram_media||p.media_items||[],label:(channelNames[p.channel]||p.channel).replace(' · Telegram','')+' · Instagram'});}
