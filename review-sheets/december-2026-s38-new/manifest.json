@@ -1,5 +1,5 @@
 {
-  "revision": 38,
+  "revision": 39,
   "status": "need_review",
   "ids": [
     "IG-06",
@@ -93,17 +93,17 @@
     }
   ],
   "jpg": "00-new-only-banners.jpg",
-  "sha256": "1eddd44d8a6c1b5d35db70a827ffede24e56804efca9cce2ce344e7ca43d56d7",
+  "sha256": "99fbfabc1f6ec22eedb40d996f45befdec11620c1efd46b1d65a90a92053a9ce",
   "media": [
     {
       "id": "IG-06",
       "items": [
         {
-          "file": "media/dec-2026-s38/IG-06-1.webp",
+          "file": "media/dec-2026-s39/IG-06-1.webp",
           "kind": "photo",
           "caption": "",
           "generated": false,
-          "sha256": "d91682af74d11d7770c28c6c42bc006a1810a08504ed50ab680c2ca8afcb7e16"
+          "sha256": "b06d88be40607127b841f7a6a5fd0b8323b2873951169c1e2de950bbad3e1855"
         }
       ]
     },
@@ -135,11 +135,11 @@
       "id": "IG-07",
       "items": [
         {
-          "file": "media/dec-2026-s38/IG-07-1.webp",
+          "file": "media/dec-2026-s39/IG-07-1.webp",
           "kind": "photo",
           "caption": "",
           "generated": false,
-          "sha256": "4b1ff72f4abdbc361e4c9537f62c512b3b79b9fb29dd300ee0d9997139cc7ead"
+          "sha256": "f64244270fa6d722c47a2abde52626030f996554c953ddf1e37b6f45b62387d8"
         }
       ]
     },
@@ -219,11 +219,11 @@
       "id": "IG-09",
       "items": [
         {
-          "file": "media/dec-2026-s38/IG-09-1.webp",
+          "file": "media/dec-2026-s39/IG-09-1.webp",
           "kind": "photo",
           "caption": "",
           "generated": false,
-          "sha256": "cab1acaebebbfde581657edad37d9d34c8a6aae595872b220f2c81b867b9bc1d"
+          "sha256": "e0f4bc4e4f04aaa64fda7e5823ffce216b416e6f035c6675a7be0c1b74413699"
         }
       ]
     },
@@ -303,11 +303,11 @@
       "id": "IG-11",
       "items": [
         {
-          "file": "media/dec-2026-s38/IG-11-1.webp",
+          "file": "media/dec-2026-s39/IG-11-1.webp",
           "kind": "photo",
           "caption": "",
           "generated": false,
-          "sha256": "7ed4569b177c363be25776c78df4a5a250fcc939203747265973c8f3da9c0228"
+          "sha256": "74a477cf19b663f1f01ce30498437ab8df0ecc6750306be46bff88cef6ed496d"
         }
       ]
     },
@@ -315,11 +315,11 @@
       "id": "IG-12",
       "items": [
         {
-          "file": "media/dec-2026-s38/IG-12-1.webp",
+          "file": "media/dec-2026-s39/IG-12-1.webp",
           "kind": "photo",
           "caption": "",
           "generated": false,
-          "sha256": "5732c72bfe8918901bb8e756c14d4db1bff05860b73ee4535ecb37f077861d0d"
+          "sha256": "0b6d6410d040af43477b73ef12d791d46c1638df821bcfd3bcff810a44d7c4f4"
         }
       ]
     },
@@ -351,11 +351,11 @@
       "id": "IG-13",
       "items": [
         {
-          "file": "media/dec-2026-s38/IG-13-1.webp",
+          "file": "media/dec-2026-s39/IG-13-1.webp",
           "kind": "photo",
           "caption": "",
           "generated": false,
-          "sha256": "6b2d0cf1f30086eef01db94cfc879ee58fbe75bcd747d6d32669339788669d83"
+          "sha256": "db1d53b887c85dadb0e4c95c186fed473ff4595f7e6a1625948b8c256f33cc9a"
         }
       ]
     },
@@ -411,11 +411,11 @@
       "id": "IG-15",
       "items": [
         {
-          "file": "media/dec-2026-s38/IG-15-1.webp",
+          "file": "media/dec-2026-s39/IG-15-1.webp",
           "kind": "photo",
           "caption": "",
           "generated": false,
-          "sha256": "862db6d980b85e70fb9157a1a9018c1b98603604034db8ae965515a743c87889"
+          "sha256": "74282893737214249beaaec2e6345b5b8e4bc00d3034eddb1a5309408e9dafd5"
         }
       ]
     },
