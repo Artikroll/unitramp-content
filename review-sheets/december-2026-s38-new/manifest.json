@@ -1,0 +1,462 @@
+{
+  "revision": 38,
+  "status": "need_review",
+  "ids": [
+    "IG-06",
+    "IG-07",
+    "IG-08",
+    "IG-09",
+    "IG-10",
+    "IG-11",
+    "IG-12",
+    "IG-13",
+    "IG-14",
+    "IG-15",
+    "ВК-09",
+    "ВК-10",
+    "ВК-11",
+    "ВК-12",
+    "ВК-13",
+    "ВК-14",
+    "ВК-15",
+    "ВК-16",
+    "ВК-17",
+    "ВК-18",
+    "ВК-19",
+    "ВК-20",
+    "ВК-21",
+    "КИР-09",
+    "КИР-10",
+    "РОМ-09",
+    "РОМ-10",
+    "РОМ-11",
+    "РОМ-12",
+    "ТГ-16"
+  ],
+  "post_count": 30,
+  "card_count": 30,
+  "groups": [
+    {
+      "channel": "TG Романа",
+      "ids": [
+        "РОМ-09",
+        "РОМ-10",
+        "РОМ-11",
+        "РОМ-12"
+      ]
+    },
+    {
+      "channel": "TG Кирилла",
+      "ids": [
+        "КИР-09",
+        "КИР-10"
+      ]
+    },
+    {
+      "channel": "TG компании",
+      "ids": [
+        "ТГ-16"
+      ]
+    },
+    {
+      "channel": "VK",
+      "ids": [
+        "ВК-09",
+        "ВК-10",
+        "ВК-11",
+        "ВК-12",
+        "ВК-13",
+        "ВК-14",
+        "ВК-15",
+        "ВК-16",
+        "ВК-17",
+        "ВК-18",
+        "ВК-19",
+        "ВК-20",
+        "ВК-21"
+      ]
+    },
+    {
+      "channel": "Instagram",
+      "ids": [
+        "IG-06",
+        "IG-07",
+        "IG-08",
+        "IG-09",
+        "IG-10",
+        "IG-11",
+        "IG-12",
+        "IG-13",
+        "IG-14",
+        "IG-15"
+      ]
+    }
+  ],
+  "jpg": "00-new-only-banners.jpg",
+  "sha256": "1eddd44d8a6c1b5d35db70a827ffede24e56804efca9cce2ce344e7ca43d56d7",
+  "media": [
+    {
+      "id": "IG-06",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/IG-06-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "d91682af74d11d7770c28c6c42bc006a1810a08504ed50ab680c2ca8afcb7e16"
+        }
+      ]
+    },
+    {
+      "id": "ВК-09",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-09-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "a09adfb23710d1b3a1620c34337b01379e28353d7a2cd0eebd2ce70cf9bcf773"
+        }
+      ]
+    },
+    {
+      "id": "РОМ-09",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/РОМ-09-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "26c3e709cb6e99ff32c96e111d2013f4b51fab005b57e3c4a899fbcd682372c6"
+        }
+      ]
+    },
+    {
+      "id": "IG-07",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/IG-07-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "4b1ff72f4abdbc361e4c9537f62c512b3b79b9fb29dd300ee0d9997139cc7ead"
+        }
+      ]
+    },
+    {
+      "id": "ВК-10",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-10-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "9409d39fd0303efeb9a27f45380bbb033964490f1c4daf23b1357369ab3d978d"
+        }
+      ]
+    },
+    {
+      "id": "ВК-11",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-11-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "bf15cabac4378e0274d0ef311d7cb1f870dfa1ababf501005fd17626a9c7d521"
+        }
+      ]
+    },
+    {
+      "id": "IG-08",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/IG-08-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "47232dc4c2b3472922904b1e0e5c9a4ac7d004684cd8beacfefe56dcd9ad431f"
+        }
+      ]
+    },
+    {
+      "id": "ВК-12",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-12-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "6001e040a16a8b2eea127ff8f078bf12f2b1d55c87919cec844e4b34122193cb"
+        }
+      ]
+    },
+    {
+      "id": "РОМ-10",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/РОМ-10-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "e3d0e0a0c340aee445d7937c40ba9bcf6a2677f833bb6bcec3aec82bb73f4bf3"
+        }
+      ]
+    },
+    {
+      "id": "ТГ-16",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ТГ-16-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "1849d8ed73e4480ee29d989d6f6c424f4dcf0ced12fabe7758593bf38fb8d51e"
+        }
+      ]
+    },
+    {
+      "id": "IG-09",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/IG-09-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "cab1acaebebbfde581657edad37d9d34c8a6aae595872b220f2c81b867b9bc1d"
+        }
+      ]
+    },
+    {
+      "id": "ВК-13",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-13-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "7f6440062490dfe006139921fd5985abd33e42a6593d1dda51dab7e0fee81e1b"
+        }
+      ]
+    },
+    {
+      "id": "КИР-09",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/КИР-09-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "7752fb1ec5c231e04f6c085403cf449b9ed033a772311d7c455d9fd801263fe6"
+        }
+      ]
+    },
+    {
+      "id": "ВК-14",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-14-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "cd715070cddafda289fde50c6450ebaa5b5142b329fccd8812ae24c3d33dc15f"
+        }
+      ]
+    },
+    {
+      "id": "IG-10",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/IG-10-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "92ffcb65bf020b5941881a389c91502d7f72332a3bfb22dbc171eb3741f02e03"
+        }
+      ]
+    },
+    {
+      "id": "ВК-15",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-15-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "3e035a645c7035fe41270ea0970d4a23a63e0bd8f44bf4c74988da3a82b6b1d9"
+        }
+      ]
+    },
+    {
+      "id": "РОМ-11",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/РОМ-11-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "d23eef0ae6ba5f41ab30e8b0e455e44c8a3fe2edaf4ccae0e52b2aa42a56bf34"
+        }
+      ]
+    },
+    {
+      "id": "IG-11",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/IG-11-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "7ed4569b177c363be25776c78df4a5a250fcc939203747265973c8f3da9c0228"
+        }
+      ]
+    },
+    {
+      "id": "IG-12",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/IG-12-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "5732c72bfe8918901bb8e756c14d4db1bff05860b73ee4535ecb37f077861d0d"
+        }
+      ]
+    },
+    {
+      "id": "ВК-16",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-16-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "75d01ddcd9dc92d46085d19ecf11a19841a00f2da6c55b21e5f3406466fb72f3"
+        }
+      ]
+    },
+    {
+      "id": "ВК-17",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-17-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "679be96bab3d959405798e1fb67724e6cc453d7afa4dcf9cd9560c789717c308"
+        }
+      ]
+    },
+    {
+      "id": "IG-13",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/IG-13-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "6b2d0cf1f30086eef01db94cfc879ee58fbe75bcd747d6d32669339788669d83"
+        }
+      ]
+    },
+    {
+      "id": "РОМ-12",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/РОМ-12-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "257b21bc044b622939280f2781219d9693eab6e8359eb222a27785316811eff6"
+        }
+      ]
+    },
+    {
+      "id": "IG-14",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/IG-14-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "b55ec70f898487d615ab62e611342e29e264bc3eb9bdd8af6730821eaf3a4f7f"
+        }
+      ]
+    },
+    {
+      "id": "ВК-18",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-18-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "dfd86a85ae540003f67a78f145372a7ec707dc2cf7089c73d55013a4dcf281fc"
+        }
+      ]
+    },
+    {
+      "id": "ВК-19",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-19-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "3af9d2ad92bbb599e5b39b887bf0cd8c052eda269998cbb62a55ebfa78f36ad9"
+        }
+      ]
+    },
+    {
+      "id": "IG-15",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/IG-15-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": false,
+          "sha256": "862db6d980b85e70fb9157a1a9018c1b98603604034db8ae965515a743c87889"
+        }
+      ]
+    },
+    {
+      "id": "ВК-20",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-20-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "300b105382b11c1a56f70274a5abb262fee8f287323ced7d7d3024c97132876e"
+        }
+      ]
+    },
+    {
+      "id": "ВК-21",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/ВК-21-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "18d8fd548faffcf9c355446e633779137688fcc67d96b22877f4f0b6bd21444e"
+        }
+      ]
+    },
+    {
+      "id": "КИР-10",
+      "items": [
+        {
+          "file": "media/dec-2026-s38/КИР-10-1.webp",
+          "kind": "photo",
+          "caption": "",
+          "generated": true,
+          "sha256": "d4b0b76a8e86dba82fb77111c833b67bcc2c43b4b2ad569edf6dff519abb4aa5"
+        }
+      ]
+    }
+  ],
+  "source_id_list_provided": true,
+  "visual_content_not_automatically_audited": true,
+  "user_approval_set": false
+}
