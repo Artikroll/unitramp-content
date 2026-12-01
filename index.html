@@ -2983,7 +2983,7 @@ function novPostTable(posts) {
     <table class="n11-table"><thead><tr><th>Дата и канал</th><th>Публикация</th>
       <th>Просмотры</th>${novMetrics.map(([, label]) => `<th>${label}</th>`).join('')}
     </tr></thead><tbody>${list.map(p => `<tr>
-      <td>${novDay(p.published_at)}<small>${esc(p.account_label)} · ${esc(p.platform)}</small></td>
+      <td>${novDay(p.published_at)}<small>${esc(p.account_label.includes(p.platform) ? p.account_label : p.account_label + ' · ' + p.platform)}</small></td>
       <td>${novLink(p.url, p.title || p.format)}<small>${esc(p.format)}</small></td>
       ${['views', ...novMetrics.map(([key]) => key)].map(key => `<td>${novN(p[key], key === 'interactions' && p.interactions_minimum)}
         ${p[key] == null ? '' : `<small>${novDay(p.metric_dates[key])}</small>`}</td>`).join('')}
@@ -3050,6 +3050,7 @@ const NOV_STYLES = `<style>
    .n11-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
    .n11-kpis button:first-child{grid-column:span 2}
    .n11-kpis .kpi b{font-size:20px}
+   #nov-fact-posts .seg{display:flex;flex-wrap:wrap;max-width:100%}
    .n11-table th,.n11-table td{padding:7px;font-size:.78rem}
  }
  </style>`;
@@ -3076,7 +3077,7 @@ async function viewNovemberStats(month) {
     <p class="n11-note">Публикации за 1–30 ноября · обновление счётчиков 1 декабря</p>
     <div class="kpis n11-kpis">${charts.map(([key, value, label]) => `<button class="kpi" data-nov-metric="${key}">
       <b>${novN(value, key === 'i' && totals.interactions_minimum)}</b><span>${label}</span></button>`).join('')}</div>
-    <p class="n11-note">Просмотры и действия накоплены публикациями ноября к дате замера, включая показанное площадками после конца месяца.
+    <p class="n11-note">Накопленные счётчики ноябрьских постов могут включать просмотры и действия после 30 ноября.
     ${novMeasure(totals)}. Знак ≥ обозначает итог по доступным данным. «н/д» означает отсутствие подтверждённого счётчика.</p>
     ${all ? `<p class="n11-note"><b>Просмотры, полученные именно 1–30 ноября.</b>
        ${calendar.length ? calendar.map(p => `${esc(p.label)}: ${novCalendar(p)}`).join(' · ') + '. Общий итог: н/д.' : 'Общий итог: н/д. Доступные источники показывают накопленные счётчики или иной период.'}</p>` : ''}
