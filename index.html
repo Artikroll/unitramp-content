@@ -844,7 +844,7 @@ ul{margin:0;padding-left:20px}li{margin-bottom:6px}
 
 
 
-<script src="december-v7.js?v=8c622f3d160fc1ed"></script><script>
+<script src="december-v7.js?v=46a79aaebfaa8769"></script><script>
 
 
 
@@ -3405,7 +3405,7 @@ async function cp(id,b,plain=false){
 
 
 
-  if(!plain&&navigator.clipboard?.write&&window.ClipboardItem)await navigator.clipboard.write([new ClipboardItem({'text/plain':new Blob([text],{type:'text/plain'}),'text/html':new Blob([rich],{type:'text/html'})})]);
+  if(!plain&&navigator.clipboard?.write&&window.ClipboardItem)await navigator.clipboard.write([new ClipboardItem({'text/plain':new Blob([text],{type:'text/plain'}),'text/html':new Blob([id.startsWith('d6-')&&paragraphs.length===el.children.length&&paragraphs.length?'<p>'+rich+'</p>':rich],{type:'text/html'})})]);
 
 
 
