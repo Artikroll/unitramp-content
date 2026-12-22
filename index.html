@@ -2680,7 +2680,7 @@ items:[]},
 
 
 
-{key:'2027-01',label:'Январь · месяц 4',period:'январь 2027',plan:'plan-m4.html',template:true,extra:'',notes:[],
+{key:'2027-01',label:'Январь · месяц 4',period:'январь 2027',plan:'plan-m4.html',ready:true,template:true,extra:'',notes:[],
 
 
 
@@ -3737,6 +3737,7 @@ function header(){const M=MONTHS[st.m];const R=rows(M);
 
 
 
+ if(M.key==='2027-01'){document.getElementById('plats').innerHTML='';return}
  document.getElementById('plats').innerHTML=(M.key==='2026-12'?DEC_PLATS:M.key==='2026-11'?NOV_PLATS:PLATS).map(p=>{let c='';if(M.key==='2026-12')c=decCount(p);else if(CONTENT.includes(p)&&!M.template){const rr=R.filter(r=>r.pl==p);c=p=='Pinterest'?(parseInt(rr[0]?.f)||''):rr.length;}return `<button class="pb${p==st.p?' on':''}" data-p="${p}">${p}${c!==''?`<span>${c}</span>`:''}</button>`}).join('');
 
 
@@ -5015,7 +5016,7 @@ async function render(){const my=++seq;if(st.p==='Rutube'&&MONTHS[st.m].key!=='2
 
 
 
- if(M.key==='2026-12')h=viewDecember(M);else if(M.key==='2026-11')h=await viewNovemberStats(M,app);else if(st.p=='Менеджеры')h=await viewMgr(M,app);else if(M.template)h=await viewTemplate(M,app);else if(st.p=='Все')h=viewAll(M);else h=await viewPlat(M,app);
+ if(M.key==='2027-01')h=`<section class="s" style="padding:14px 0 0"><div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:0 16px 14px"><strong>План на январь · 86 публикаций</strong><a style="color:inherit;text-decoration:underline" href="plan-m4.html">Открыть на весь экран ↗</a></div><iframe src="plan-m4.html" title="Контент-план на январь 2027" allow="clipboard-write 'self'" style="display:block;width:100%;height:84vh;border:none;border-radius:14px"></iframe></section>`;else if(M.key==='2026-12')h=viewDecember(M);else if(M.key==='2026-11')h=await viewNovemberStats(M,app);else if(st.p=='Менеджеры')h=await viewMgr(M,app);else if(M.template)h=await viewTemplate(M,app);else if(st.p=='Все')h=viewAll(M);else h=await viewPlat(M,app);
 
 
 
